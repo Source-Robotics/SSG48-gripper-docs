@@ -2470,7 +2470,7 @@ is in the shop too.
 
 !!! note "This is a copy"
     The original is [BOM/README.md](https://github.com/Source-Robotics/SSG-48-adaptive-electric-gripper/blob/main/BOM/README.md) in the gripper's repository; this page is that file as of
-    2026-11-17 (commit `cdfb3ab`), with the reference images shown inline. If a link is broken or a part is wrong,
+    2026-12-01 (commit `6a4d6d2`), with the reference images shown inline. If a link is broken or a part is wrong,
     [open an issue](https://github.com/Source-Robotics/SSG-48-adaptive-electric-gripper/issues/new) there, and the fix lands here with the next sync. The shop's
     [starter kit](https://docs.source-robotics.com/SSG48-gripper-docs/2/build/#kits-and-the-shop) covers the driver and everything its setup needs.
 
@@ -2512,7 +2512,7 @@ This BOM lists all components required to build the SSG48 gripper. Quantities ar
 
 | Type | Quantity | Description | Link |
 |------|----------|-------------|------|
-| Shaft coupler | 1 | 8 mm hole shaft, M4 screw holes<br>![shaft_coupler](https://docs.source-robotics.com/SSG48-gripper-docs/2/assets/bom/shaft_coupler.webp){ width="120" } | [Link](https://www.aliexpress.com/item/4000208248034.html?spm=a2g0o.order_list.order_list_main.521.6af018026rwEsK)<br>[amazon.de](https://www.amazon.de/dp/B0FNWRLWR4?tag=sourcerobotic-20)<br>[amazon.com](https://www.amazon.com/dp/B08335MYGW?tag=sourcerobotic-20) |
+| Shaft coupler | 1 | 8 mm hole shaft, M4 screw holes<br>![shaft_coupler](https://docs.source-robotics.com/SSG48-gripper-docs/2/assets/bom/shaft_coupler.webp){ width="120" } | [Link](https://s.click.aliexpress.com/e/_c3lkC5EV)<br>[amazon.de](https://www.amazon.de/dp/B0FNWRLWR4?tag=sourcerobotic-20)<br>[amazon.com](https://www.amazon.com/dp/B08335MYGW?tag=sourcerobotic-20) |
 | MGN7C slider | 2 | ![MGN7C_carriage](https://docs.source-robotics.com/SSG48-gripper-docs/2/assets/bom/MGN7C_carriage.webp){ width="120" } | [Link](https://s.click.aliexpress.com/e/_oEZfs3x)<br>[amazon.de](https://www.amazon.de/s?k=MGN7C+slider&tag=sourcerobotic-20)<br>[amazon.com](https://www.amazon.com/dp/B08ZS6DFCN?tag=sourcerobotic-20) |
 | Linear guide | 1 | 100 mm<br>![MGN7_rail](https://docs.source-robotics.com/SSG48-gripper-docs/2/assets/bom/MGN7_rail.webp){ width="120" } | [Link](https://s.click.aliexpress.com/e/_oBSDfjN)<br>[amazon.de](https://www.amazon.de/s?k=MGN7+linear+rail&tag=sourcerobotic-20)<br>[amazon.com](https://www.amazon.com/s?k=mgn7c+linear+rail&tag=sourcerobotic-20) |
 | Magnet | 1 | 6 mm diameter, 2.5 mm thickness, diametrically magnetised<br>![magnet_diametrically](https://docs.source-robotics.com/SSG48-gripper-docs/2/assets/bom/magnet_diametrically.webp){ width="120" } | [Link](https://source-robotics.com/products/6x2-5mm-diametrical-neodymium-magnet) |
