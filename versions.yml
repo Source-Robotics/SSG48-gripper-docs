@@ -21,10 +21,10 @@ product:
 # source at this tag. The gripper has no firmware of its own: it is a Spectral Micro BLDC driver in gripper mode.
 firmware:
   name: Spectral
-  version: "110"
+  version: "111"
   repository: https://github.com/Source-Robotics/Spectral-Micro-BLDC-controller
-  tag: V110
-  released: 2026-11-13
+  tag: V111
+  released: 2026-12-08
   # The firmware's source folder in that repository, and its Controller_mode numbers with their names (for the
   # "enters mode" column of the UART reference). tools/sync_firmware.py reads both.
   src: Spectral BLDC Firmware/src
@@ -55,9 +55,9 @@ manuals:
   ssg48:
     number: SR-5004
     title: SSG-48 Gripper Manual
-    revision: 2026.E
-    status: published
-    published: 2026-11-13
+    revision: 2026.F
+    status: draft
+    published: null
     firmware: true
     applies_to: with the Spectral Micro driver PCB v2.0
     covers: "the SSG-48 adaptive electric gripper: safety, technical data, installation, setup, operation over CAN, UART, Python and ROS 2, firmware, the build guide; the gripper's API reference; guides"

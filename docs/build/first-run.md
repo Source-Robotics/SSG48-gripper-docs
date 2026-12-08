@@ -44,6 +44,11 @@ The whole routine and its messages are in [Calibration](https://docs.source-robo
 on the Spectral Micro site. `#Default` also resets the serial number the driver reports; note what `#SERNUM`
 prints before you start if you need it.
 
+!!! note "The motor goes on turning"
+    After `Calibration success!` the driver measures the encoder table and the anti-cogging, and from firmware 111
+    checks the angle offset between them. The motor turns for another minute or two, faster during that check, and the
+    driver saves everything when it finishes. Start step 2 when `#Info` no longer shows `running:` under `In force:`.
+
 !!! success "Check"
     The driver ends with `Calibration success!`. If it stops with an error, check the motor's three wires and the
     encoder magnet, and see [Calibration](https://docs.source-robotics.com/Spectral-BLDC-docs/latest/05-setup/calibration/).
