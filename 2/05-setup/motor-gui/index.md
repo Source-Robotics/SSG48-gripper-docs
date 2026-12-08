@@ -36,7 +36,8 @@ testing; everything it does is one CAN message, so what you learn here carries o
     waiting for feedback: [The gripper does not answer](https://docs.source-robotics.com/SSG48-gripper-docs/2/09-troubleshooting/#the-gripper-does-not-answer).
 
 The panel works with one gripper at a time; to work with another on the same bus, pick its node. The **Motor**
-side of the switch shows the same driver as a motor, which the gripper does not need.
+side of the switch shows the same driver as a motor, which the gripper does not need. Its **Calibration** is for a motor
+on its own and does not start while the driver is in gripper mode.
 
 ## Try it without a gripper
 
@@ -84,9 +85,9 @@ CAN ID is 6, the PAR6 gripper's, so change it before applying for another robot.
 [Driver configuration](https://docs.source-robotics.com/SSG48-gripper-docs/2/build/first-run/) says when to apply it, and lists the same settings as commands
 for a terminal.
 
-The *SSG-48* preset writes the same values on firmware 109 and 110.
+The *SSG-48* preset writes the same values on firmware 109 and newer.
 
-Over CAN, Motor GUI 0.7.0 applies a preset whole on firmware 110: gripper mode, the thermistor and `#Rstint` go
+Over CAN, Motor GUI applies a preset whole on firmware 110 and newer: gripper mode, the thermistor and `#Rstint` go
 out as parameters 92, 91 and 90. On 109 those three need UART.
 
 ## Calibration prompt

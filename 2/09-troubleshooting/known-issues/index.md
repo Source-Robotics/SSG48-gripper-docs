@@ -7,7 +7,7 @@ place. Which versions work together is in [Versions and compatibility](https://d
 
 ### Spectral driver firmware
 
-Seen in: 110.
+Seen in: 111.
 
 | | What happens | What to do | More |
 |---|---|---|---|
@@ -38,6 +38,7 @@ Seen in: 0.9.1.
 | KI-13 | Gripper moves set the driver's current limit (`#Ilim`, parameter 16) to the current of each command, and the gripper calibration set it to 500 mA. A Send_Save_config or `#Save` then stored that as the driver's limit. | 110: the gripper and its calibration push with their own current; the driver's limit stays as set | [Driver setup and first run, current limit](https://docs.source-robotics.com/SSG48-gripper-docs/2/build/first-run/#current-limit) |
 | KI-14 | Brake or coast when idle (parameter 18) was not saved. After every power-up the driver coasted, whatever was set before Send_Save_config. | 110: Send_Save_config keeps it; a driver that never saved it coasts, as before | [System, parameters a gripper uses](https://docs.source-robotics.com/SSG48-gripper-docs/2/reference/can/system/#parameters-a-gripper-uses) |
 | KI-15 | With the watchdog's action set to hold or descend, a watchdog that ran out while the gripper was idle started the hold or the descend later, when the next gripper command arrived, for the whole fallback time. | 110: hold and descend start only when the watchdog runs out in gripper mode | [System, Send_Watchdog](https://docs.source-robotics.com/SSG48-gripper-docs/2/reference/can/system/#send_watchdog) |
+| KI-16 | While a second gripper calibration ran, the gripper still reported "calibrated" from the first one. A host that waited for the calibrated bit went on while the jaws were moving. | 111: the gripper reads not calibrated from the start of a calibration until it has ended well | [How the gripper works, the states](https://docs.source-robotics.com/SSG48-gripper-docs/2/06-operation/how-it-works/#the-states) |
 
 ## Something that is not here
 
