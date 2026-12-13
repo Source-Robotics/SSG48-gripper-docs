@@ -4,6 +4,41 @@ What changed in each release of the Spectral firmware the gripper runs, from the
 repository, up to the release this site describes. Entries about the driver's motion modes do not concern a
 gripper; the gripper mode, the CAN protocol and the bootloader do.
 
+## V112 (2026-12-13)
+
+Spectral BLDC firmware **V112** — application image for flashing via the Spectral bootloader. It adds four settings for robots, all off until you switch them on: an encoder table written by a computer, a speed error that stops a runaway motor, a d current that follows the load, and an anti-windup for the speed loop. It also lets a program restore the voltage limit of older drivers. The [manual](https://docs.source-robotics.com/Spectral-BLDC-docs/) describes it. What a driver keeps after the update: [Upgrading from older firmware](https://docs.source-robotics.com/Spectral-BLDC-docs/latest/07-firmware/upgrading/).
+
+#### Encoder
+- **An encoder table from a computer (parameter 102).** The encoder reads the shaft angle with an error that repeats every turn, and the driver corrects it with a table of 128 entries. Until now only the driver could measure that table. Now a program can write one: the 128 entries into buffer 5, then 1 to parameter 102. The driver checks it first (complete, no entry beyond 30° electrical, at most 4° of the shaft from the lowest to the highest, no mean beyond 2° electrical, no calibration running) and uses it from the next control cycle, in any mode, without a jump. Reading 102 says whose table is in force, or why one was refused. Save config keeps it; parameter 53 switches it off and on; the driver's own measurement replaces it. Taking a table switches the anti-cogging off: identify it again if you use it.
+- **Python library 1.24 measures such a table** from the motor's back-EMF while it turns steadily both ways. On a bare BLDC it left 0.12° electrical rms, where the driver's own table left 0.68°. **The motor turns for about a minute and a half: keep the shaft free, and never run it on an assembled robot or gripper.** `#Encal state` says when the table came from a computer.
+
+#### Safety
+- **A speed error with a threshold (parameter 103, in ticks/s).** While the driver drives the motor and the speed stays above this value for 1 ms, the driver stops with a speed error and lets the motor coast (on the Spectral Micro an error always coasts; parameter 18 is for idle). The motor then no longer holds until the error is cleared. It ends a runaway, it does not prevent one: a bare motor driven hard was up to 30,000 ticks/s (almost two turns a second) past the threshold by the time it tripped. Set it above every speed you use, the calibration's included (its offset check turns the motor at 12,000 to 60,000 ticks/s, picked for the motor), or set it to 0 before you calibrate; do not use it on a joint that would fall. Not in idle. 0 (the default) is off; Save config keeps it.
+- **Plug and unplug the UART adapter only with the supply off, and never during a calibration.** A connector pulled while the motor draws current can let go of its ground pin first and destroy the microcontroller: it happened to a Spectral Micro on our bench. The manual now says so on its safety and calibration pages.
+
+#### Motion
+- **A d current that follows the load (parameter 104, in mA per A).** The driver adds this much d current for every ampere of q current it asks for, on top of parameter 58: at 200, a push of 2.5 A gets 500 mA. It is meant for a motor that has to hold near its current limit, where a d current that grows with the load steadies the rotor. A d current gives no torque and warms the motor. It follows within about 6 ms and gives way near the voltage limit. 0 (the default) is off; Save config keeps it.
+- **An anti-windup for the speed loop (parameter 105, 0 or 1).** With 1, the speed loop's integral stops growing while the motor is already at its current limit. A motor held off its position at the current limit, by a hand or a collision, then goes less far past its position when it is let go: the integral keeps what it gathered before the limit, but stops adding to it. Motion that never reaches the current limit is unchanged. 0 (the default) is as before; Save config keeps it. On a bare BLDC motor, a speed step at the current limit overshot 6.2 to 6.8 % instead of 10 to 15.5 %.
+
+#### Fixes
+- **A program can restore the voltage limit of an older driver.** On a driver whose settings were first saved by firmware older than the voltage limit, parameter 17 read -1. The driver treated it as 0 (the supply voltage), but a program that read all settings and wrote them back was refused. 112 reads it as 0.
+
+#### Compatibility
+- The settings, the motor calibration and the encoder table are kept. The gripper calibration is kept in RAM, as always: calibrate the gripper after the update.
+- 102 to 105 start off. Save config keeps 103, 104, 105 and a table written through 102.
+- [Python library 1.24](https://github.com/Source-Robotics/Spectral-BLDC-Python/releases/tag/v1.24) and [Motor GUI 0.9.0](https://motorgui.com/) know the new parameters; the library also measures the table. With older ones, use the parameters' numbers (`Send_Parameter(103, 50000)` in Python, `#Par 103,50000` over UART).
+- Tested for this release on a bare BLDC motor, with all of 111's tests run again; the same features also ran on stepper motors with the STEPFOC. Not tested: an SSG-48 gripper on 112 (nothing gripper-specific changed), and a downgrade to 111.
+
+#### Assets
+- `spectral-bldc-firmware-V112.bin` — application firmware image (flash at `0x08003000`, target STM32F103CB).
+- `firmware.json` — manifest with version, size, and SHA-256 for download verification by the web flasher.
+
+#### Integrity
+- SHA-256: `b42f298801aee4179d3c80e187a711f41487ab517fd39a0387677071b3272b14`
+- Size: 118028 bytes
+
+Built from commit e264f7b on `Bootloader_main` (`#Info` shows it as `Build: E264F7B`). Includes bootloader entry support (CAN/UART reset-into-bootloader).
+
 ## V111 (2026-12-08)
 
 Spectral BLDC firmware **V111** — application image for flashing via the Spectral bootloader. **Recommended for everyone: it fixes a bug that could save wrong settings.** It also calibrates over CAN, checks its own calibration, and adds four settings for robots, all off until you switch them on. The [manual](https://docs.source-robotics.com/Spectral-BLDC-docs/) describes it. What a driver keeps after the update: [Upgrading from older firmware](https://docs.source-robotics.com/Spectral-BLDC-docs/latest/07-firmware/upgrading/).

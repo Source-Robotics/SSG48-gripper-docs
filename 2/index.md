@@ -8,13 +8,13 @@
 
 **SSG-48 gripper release:** 2
 
-**Firmware:** Spectral 111
+**Firmware:** Spectral 112
 
-**Revision:** 2026.F
+**Revision:** 2026.G
 
-**Published:** 2026-12-08
+**Published:** 2026-12-13
 
-**Applies to:** SSG-48 gripper release 2 with the Spectral Micro driver PCB v2.0, Spectral firmware 111
+**Applies to:** SSG-48 gripper release 2 with the Spectral Micro driver PCB v2.0, Spectral firmware 112
 
 *Original instructions*
 

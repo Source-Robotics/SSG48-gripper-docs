@@ -7,7 +7,7 @@ place. Which versions work together is in [Versions and compatibility](https://d
 
 ### Spectral driver firmware
 
-Seen in: 111.
+Seen in: 112.
 
 | | What happens | What to do | More |
 |---|---|---|---|
