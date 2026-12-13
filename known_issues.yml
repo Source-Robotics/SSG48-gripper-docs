@@ -15,7 +15,7 @@
 #   since       the date the issue was recorded
 
 components:
-  firmware: {name: Spectral driver firmware, version: "111"}
+  firmware: {name: Spectral driver firmware, version: "112"}
   python: {name: Python library (Spectral-BLDC), version: "1.21"}
   parol6_api: {name: PAROL6 Python API (parol6), version: "0.9.1"}
 

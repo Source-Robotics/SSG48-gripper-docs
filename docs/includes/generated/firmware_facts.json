@@ -328,6 +328,11 @@
     "lengths": [],
     "responds": []
    },
+   "PARAM_ID_FOLLOW": {
+    "empty": false,
+    "lengths": [],
+    "responds": []
+   },
    "PARAM_ID_SETPOINT": {
     "empty": false,
     "lengths": [],
@@ -384,6 +389,11 @@
     "responds": []
    },
    "PARAM_OVERCURRENT_MA": {
+    "empty": false,
+    "lengths": [],
+    "responds": []
+   },
+   "PARAM_OVERSPEED": {
     "empty": false,
     "lengths": [],
     "responds": []
@@ -505,6 +515,11 @@
    },
    "PARAM_VELOCITY_LIMIT": {
     "empty": true,
+    "lengths": [],
+    "responds": []
+   },
+   "PARAM_VEL_ANTI_WINDUP": {
+    "empty": false,
     "lengths": [],
     "responds": []
    },
@@ -849,7 +864,7 @@
    }
   }
  },
- "commit": "c64b24566592",
+ "commit": "94107c58a592",
  "defaults": [
   {
    "comment": "",
@@ -1054,6 +1069,21 @@
   {
    "comment": "ticks/s, the speed limit of torque and PD modes (parameter 101); 0 none",
    "name": "speed_cap",
+   "value": "0"
+  },
+  {
+   "comment": "ticks/s, the speed error's threshold (parameter 103); 0 none",
+   "name": "overspeed",
+   "value": "0"
+  },
+  {
+   "comment": "mA of d current per A of |Iq setpoint| (parameter 104); 0 none",
+   "name": "id_follow",
+   "value": "0"
+  },
+  {
+   "comment": "1: the speed loop's integral stops at the current limit (parameter 105)",
+   "name": "vel_anti_windup",
    "value": "0"
   },
   {
@@ -1782,7 +1812,12 @@
    "value": "0"
   }
  ],
- "tag": "V111",
+ "prerelease": {
+  "commit": "94107c58a592",
+  "firmware_version_in_source": "112",
+  "ref": "94107c5"
+ },
+ "tag": "V112",
  "uart": {
   "accepted": [],
   "handlers": [
@@ -2500,5 +2535,5 @@
    }
   ]
  },
- "version": "111"
+ "version": "112"
 }
