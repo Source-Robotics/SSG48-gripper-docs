@@ -864,7 +864,7 @@
    }
   }
  },
- "commit": "94107c58a592",
+ "commit": "e264f7bea595",
  "defaults": [
   {
    "comment": "",
@@ -1812,11 +1812,6 @@
    "value": "0"
   }
  ],
- "prerelease": {
-  "commit": "94107c58a592",
-  "firmware_version_in_source": "112",
-  "ref": "94107c5"
- },
  "tag": "V112",
  "uart": {
   "accepted": [],
