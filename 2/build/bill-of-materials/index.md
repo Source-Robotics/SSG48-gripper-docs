@@ -2,7 +2,7 @@
 
 !!! note "This is a copy"
     The original is [BOM/README.md](https://github.com/Source-Robotics/SSG-48-adaptive-electric-gripper/blob/main/BOM/README.md) in the gripper's repository; this page is that file as of
-    2026-12-01 (commit `6a4d6d2`), with the reference images shown inline. If a link is broken or a part is wrong,
+    2026-12-28 (commit `9b542fa`), with the reference images shown inline. If a link is broken or a part is wrong,
     [open an issue](https://github.com/Source-Robotics/SSG-48-adaptive-electric-gripper/issues/new) there, and the fix lands here with the next sync. The shop's
     [starter kit](https://docs.source-robotics.com/SSG48-gripper-docs/2/build/#kits-and-the-shop) covers the driver and everything its setup needs.
 
@@ -21,8 +21,18 @@ This BOM lists all components required to build the SSG48 gripper. Quantities ar
 | M2 | 10 mm | 1 |  |  |
 | M3 | 8 mm | 7 | Cheese head screw |  |
 | M4 | 10 mm | 4 |  |  |
-| M3 | 12 mm | 4 |  |  |
+| M3 | 12 mm | 5 | 1 more for a PAROL6: the homing screw in the coupler connector |  |
 | M3 | 10 mm | 4 |  |  |
+
+### Screws for the fingers
+
+Not counted above: they depend on the [fingers](https://github.com/Source-Robotics/SSG-48-adaptive-electric-gripper/tree/main/Print%20files/Jaws) you print. The screws at the jaw must go 5 to 7 mm into it: the hole is 8 mm deep, and a longer screw pushes the brass insert out.
+
+| Fingers | Diameter / Type | Length | Quantity | Description | Link |
+|---------|-----------------|--------|----------|-------------|------|
+| Finger_1 | M3 | 12 mm | 8 | Hold the two fingers on the jaws |  |
+| fin_ray_1 or fin_ray_3 | M3, low head | 8 mm | 8 | Hold the two jaw plates (Jaw_plate_fin_ray) on the jaws. The pocket for the head is 2.25 mm deep: a normal head stands out of it |  |
+| fin_ray_1 or fin_ray_3 | M3 | 10 mm | 12 | Hold the two fingers in the jaw plates, three from each side |  |
 
 ## Brass Inserts
 
@@ -48,6 +58,7 @@ This BOM lists all components required to build the SSG48 gripper. Quantities ar
 | MGN7C slider | 2 | ![MGN7C_carriage](https://docs.source-robotics.com/SSG48-gripper-docs/2/assets/bom/MGN7C_carriage.webp){ width="120" } | [Link](https://s.click.aliexpress.com/e/_oEZfs3x)<br>[amazon.de](https://www.amazon.de/s?k=MGN7C+slider&tag=sourcerobotic-20)<br>[amazon.com](https://www.amazon.com/dp/B08ZS6DFCN?tag=sourcerobotic-20) |
 | Linear guide | 1 | 100 mm<br>![MGN7_rail](https://docs.source-robotics.com/SSG48-gripper-docs/2/assets/bom/MGN7_rail.webp){ width="120" } | [Link](https://s.click.aliexpress.com/e/_oBSDfjN)<br>[amazon.de](https://www.amazon.de/s?k=MGN7+linear+rail&tag=sourcerobotic-20)<br>[amazon.com](https://www.amazon.com/s?k=mgn7c+linear+rail&tag=sourcerobotic-20) |
 | Magnet | 1 | 6 mm diameter, 2.5 mm thickness, diametrically magnetised<br>![magnet_diametrically](https://docs.source-robotics.com/SSG48-gripper-docs/2/assets/bom/magnet_diametrically.webp){ width="120" } | [Link](https://source-robotics.com/products/6x2-5mm-diametrical-neodymium-magnet) |
+| Magnet | 1 | 8 mm diameter, 3 mm thickness (the Amazon ones are 2.5 mm thick). Only for the PAR6: the J6 homing magnet in the coupler connector | [Link](https://s.click.aliexpress.com/e/_c4tF3Rzf)<br>[amazon.de](https://www.amazon.de/dp/B00DCF7MYC?tag=sourcerobotic-20)<br>[amazon.com](https://www.amazon.com/dp/B0DHQ7QVBB?tag=sourcerobotic-20) |
 
 ## Electronics
 
