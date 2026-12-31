@@ -37,8 +37,9 @@ homing offset for it: [On PAROL6 and PAR6](https://docs.source-robotics.com/SSG4
 
 ## PAR6
 
-`coupler_connector_PAR6` bolts to the PAR6 wrist; the PAR6 gripper cable, wired differently from the PAROL6 one,
-goes to the robot's tool connector.
+`coupler_connector_PAR6` is screwed to the gripper body. The gripper then slides onto the shaft of the PAR6 wrist,
+the key of the shaft in the keyway of the shaft coupler, and the two set screws of the coupler hold it; the PAR6
+gripper cable, wired differently from the PAROL6 one, goes to the robot's tool connector.
 
 ## Another robot
 

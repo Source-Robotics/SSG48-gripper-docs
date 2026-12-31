@@ -12,6 +12,10 @@ coupler connector for a robot the gripper was not designed for. This guide is th
     A self-built gripper is yours to make safe: the thermistor in the windings, the current within what the motor
     stands, and the [Safety](https://docs.source-robotics.com/SSG48-gripper-docs/2/02-safety/) chapter apply to it as to a bought one.
 
+Every step of the build is also shown in 3D, in the browser: turn the model, play a step, tick off the parts.
+
+[Assembly manual in 3D](https://docs.source-robotics.com/assembly/ssg-48/)
+
 ## The steps
 
 1. [Bill of materials](https://docs.source-robotics.com/SSG48-gripper-docs/2/build/bill-of-materials/): the repository's BOM, with the reference images.

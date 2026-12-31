@@ -3016,8 +3016,9 @@ last joint, and the homing tab that joint 5 homes against.</p>
 <p>The PAROL6 software needs to know the gripper is there, and the control board firmware needs the joint 5
 homing offset for it: <a href="#06-operation-robots">On PAROL6 and PAR6</a>.</p>
 <h2 id="04-installation-mounting-par6">PAR6<a class="headerlink" href="#04-installation-mounting-par6" title="Permanent link">&para;</a></h2>
-<p><code>coupler_connector_PAR6</code> bolts to the PAR6 wrist; the PAR6 gripper cable, wired differently from the PAROL6 one,
-goes to the robot's tool connector.</p>
+<p><code>coupler_connector_PAR6</code> is screwed to the gripper body. The gripper then slides onto the shaft of the PAR6 wrist,
+the key of the shaft in the keyway of the shaft coupler, and the two set screws of the coupler hold it; the PAR6
+gripper cable, wired differently from the PAROL6 one, goes to the robot's tool connector.</p>
 <h2 id="04-installation-mounting-another-robot">Another robot<a class="headerlink" href="#04-installation-mounting-another-robot" title="Permanent link">&para;</a></h2>
 <p>Adapt the template to your flange, or use the UR5 adapter plate as a starting point. Keep the gripper's connector
 reachable, and route the cable so that it cannot be pulled by the robot's motion.</p>
@@ -4732,6 +4733,8 @@ coupler connector for a robot the gripper was not designed for. This guide is th
 <p>A self-built gripper is yours to make safe: the thermistor in the windings, the current within what the motor
 stands, and the <a href="#02-safety">Safety</a> chapter apply to it as to a bought one.</p>
 </div>
+<p>Every step of the build is also shown in 3D, in the browser: turn the model, play a step, tick off the parts.</p>
+<p><a class="md-button md-button--primary" href="https://docs.source-robotics.com/assembly/ssg-48/">Assembly manual in 3D</a></p>
 <h2 id="build-the-steps">The steps<a class="headerlink" href="#build-the-steps" title="Permanent link">&para;</a></h2>
 <ol>
 <li><a href="#build-bill-of-materials">Bill of materials</a>: the repository's <abbr title="Bill Of Materials, the list of parts to buy">BOM</abbr>, with the reference images.</li>
@@ -5122,12 +5125,13 @@ part needs them: clean every support off before assembly, the bearing seats and 
 body, the connector and its wires, the driver and the thermistor, the calibration, the linear guide, the lid, the
 coupler connector, the cable. Read it once before you start: some steps cannot be undone without taking the body
 apart again. Static electricity damages the driver: touch earthed metal before you handle it, and hold it by the
-edges.</p>
+edges. The assembly manual in 3D shows the same build step by step in the browser, with the V2 printed parts.</p>
 <object data="../../assets/pdf/SSG48_assembly_manual.pdf#view=FitH&amp;navpanes=0" type="application/pdf" width="100%" height="820">
   <p>Your browser does not show PDFs inline: <a href="../assets/pdf/SSG48_assembly_manual.pdf">download the assembly manual (PDF, 3 MB)</a>.</p>
 </object>
 
-<p><a class="md-button" href="../assets/pdf/SSG48_assembly_manual.pdf">Download the assembly manual (PDF, 3 MB)</a>
+<p><a class="md-button md-button--primary" href="https://docs.source-robotics.com/assembly/ssg-48/">The assembly manual in 3D</a>
+<a class="md-button" href="../assets/pdf/SSG48_assembly_manual.pdf">Download the assembly manual (PDF, 3 MB)</a>
 <a class="md-button" href="https://www.youtube.com/watch?v=127zXHKuqIg">The assembly video</a></p>
 <h2 id="build-mechanical-assembly-the-thermistor">The thermistor<a class="headerlink" href="#build-mechanical-assembly-the-thermistor" title="Permanent link">&para;</a></h2>
 <p>The motor has a 100K <abbr title="Negative Temperature Coefficient thermistor, the temperature sensor in the windings">NTC</abbr> thermistor in its windings; the driver stops the gripper when it reads 75 °C. Put the

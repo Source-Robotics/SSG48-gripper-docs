@@ -4,12 +4,13 @@ The repository's assembly manual, page by page: the jaws, the gear and magnet on
 body, the connector and its wires, the driver and the thermistor, the calibration, the linear guide, the lid, the
 coupler connector, the cable. Read it once before you start: some steps cannot be undone without taking the body
 apart again. Static electricity damages the driver: touch earthed metal before you handle it, and hold it by the
-edges.
+edges. The assembly manual in 3D shows the same build step by step in the browser, with the V2 printed parts.
 
 <object data="../../assets/pdf/SSG48_assembly_manual.pdf#view=FitH&amp;navpanes=0" type="application/pdf" width="100%" height="820">
   <p>Your browser does not show PDFs inline: <a href="../../assets/pdf/SSG48_assembly_manual.pdf">download the assembly manual (PDF, 3 MB)</a>.</p>
 </object>
 
+[The assembly manual in 3D](https://docs.source-robotics.com/assembly/ssg-48/)
 [Download the assembly manual (PDF, 3 MB)](https://docs.source-robotics.com/SSG48-gripper-docs/2/assets/pdf/SSG48_assembly_manual.pdf)
 [The assembly video](https://www.youtube.com/watch?v=127zXHKuqIg)
 
