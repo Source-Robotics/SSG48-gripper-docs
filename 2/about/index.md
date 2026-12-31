@@ -52,7 +52,7 @@ by any of these.
 
 | Revision | Date | Changes |
 |---|---|---|
-| 2026.G | draft | Spectral firmware 112: the driver's speed error threshold (parameter 103) and the speed loop's anti-windup (105) also work in gripper mode, the d current that follows the load (104) does not; nothing else changes for the gripper |
+| 2026.G | 2026-12-13 | Spectral firmware 112: the driver's speed error threshold (parameter 103) and the speed loop's anti-windup (105) also work in gripper mode, the d current that follows the load (104) does not; nothing else changes for the gripper |
 | 2026.F | 2026-12-08 | Spectral firmware 111: the gripper reports "not calibrated" from the start of a calibration until it has ended well (KI-16); what follows `#Cal` in the first run |
 | 2026.E | 2026-11-13 | Spectral firmware 110: a move ends cleanly, with a few mA left (KI-11); a soft start; 0 and 255 reached without pressing on the stops, each end read under a light push (KI-12); an object reported after 50 ms of standstill; the gripper pushes with its own current and leaves the driver's limit alone (KI-13); the calibration restarts from the beginning and needs 1000 ticks of stroke (KI-3); brake or coast saved (KI-14); a watchdog that runs out while idle starts no hold (KI-15); parameters 90 to 93; `#Estop` over UART |
 | 2026.D | 2026-11-10 | Spectral firmware 109: the generated CAN and UART reference; the SSG-48 preset's current gains on 109; a poll right after a move no longer cancels it (KI-10); calibration puts the current limit back (KI-5); the gripper's current clamped at 2800 mA. Python library 1.21, which reads the object detection right (KI-7) |
