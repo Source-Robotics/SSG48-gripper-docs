@@ -2,7 +2,7 @@
 
 !!! note "This is a copy"
     The original is [BOM/README.md](https://github.com/Source-Robotics/SSG-48-adaptive-electric-gripper/blob/main/BOM/README.md) in the gripper's repository; this page is that file as of
-    2026-12-28 (commit `9b542fa`), with the reference images shown inline. If a link is broken or a part is wrong,
+    2027-01-02 (commit `eb6309f`), with the reference images shown inline. If a link is broken or a part is wrong,
     [open an issue](https://github.com/Source-Robotics/SSG-48-adaptive-electric-gripper/issues/new) there, and the fix lands here with the next sync. The shop's
     [starter kit](https://docs.source-robotics.com/SSG48-gripper-docs/2/build/#kits-and-the-shop) covers the driver and everything its setup needs.
 
@@ -15,7 +15,7 @@ This BOM lists all components required to build the SSG48 gripper. Quantities ar
 
 | Diameter / Type | Length | Quantity | Description | Link |
 |-----------------|--------|----------|-------------|------|
-| M2.5 | 8 mm | 4 |  |  |
+| M2.5 | 8 mm | 4 | Countersunk screw |  |
 | M2 | 4 mm | 8 |  |  |
 | M3 | 5 mm | 5 | Cheese head screw |  |
 | M2 | 10 mm | 1 |  |  |
@@ -67,6 +67,7 @@ Not counted above: they depend on the [fingers](https://github.com/Source-Roboti
 | Spectral micro BLDC driver | 1 | [source-robotics.com](http://source-robotics.com/)<br>![Spectral_micro](https://docs.source-robotics.com/SSG48-gripper-docs/2/assets/bom/Spectral_micro.webp){ width="120" } | [Link](https://source-robotics.com/products/spectral-micro-bldc-controller) |
 | XH 2.54 mm, 300 mm, 2P, double-ended | 1 | Cable for 24 V<br>![XH_cable](https://docs.source-robotics.com/SSG48-gripper-docs/2/assets/bom/XH_cable.webp){ width="120" } | [Link](https://s.click.aliexpress.com/e/_c4XKzTj9)<br>[amazon.de](https://www.amazon.de/dp/B0CBWZLB5C?tag=sourcerobotic-20)<br>[amazon.com](https://www.amazon.com/dp/B0D6KSMK1Q?tag=sourcerobotic-20) |
 | ZH 1.5 mm, 300 mm, 2P, double-ended | 1 | Cable for CAN bus<br>![ZH_cable](https://docs.source-robotics.com/SSG48-gripper-docs/2/assets/bom/ZH_cable.webp){ width="120" } | [Link](https://s.click.aliexpress.com/e/_c4XKzTj9)<br>[amazon.de](https://www.amazon.de/dp/B0FMCW2R5B?tag=sourcerobotic-20)<br>[amazon.com](https://www.amazon.com/dp/B0DSPCFH9D?tag=sourcerobotic-20) |
+| Thin wire | 0.5 m | Inside the gripper: four pieces of 100 mm at the M8 connector, best in four colours, and three of 20 mm at the motor |  |
 | Male 4-pin connector | 1 | ![M8connectormale4pin](https://docs.source-robotics.com/SSG48-gripper-docs/2/assets/bom/M8connectormale4pin.webp){ width="120" } | [Link](https://s.click.aliexpress.com/e/_DCG5Rff)<br>[amazon.de](https://www.amazon.de/dp/B0CTTQTVPK?tag=sourcerobotic-20)<br>[amazon.com](https://www.amazon.com/dp/B0FKVL6772?tag=sourcerobotic-20) |
 | 100K NTC thermistor | 1 | NTC 100K 3950, glued into the motor windings: the driver stops the gripper at 75 °C<br>![Thermistor](https://docs.source-robotics.com/SSG48-gripper-docs/2/assets/bom/Thermistor.webp){ width="120" } | [Link](https://source-robotics.com/products/100k-ntc-thermistor) |
 | Thermal cement | 1 | Holds the thermistor in the windings and conducts the heat to it<br>![Thermal_cement](https://docs.source-robotics.com/SSG48-gripper-docs/2/assets/bom/Thermal_cement.webp){ width="120" } | [Link](https://s.click.aliexpress.com/e/_c3dBOwTD)<br>[amazon.de](https://www.amazon.de/dp/B0BR2CK4J8?tag=sourcerobotic-20)<br>[amazon.com](https://www.amazon.com/dp/B0C5D8JQ7R?tag=sourcerobotic-20) |
